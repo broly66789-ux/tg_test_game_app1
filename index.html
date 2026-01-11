@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мини-Игра в Telegram</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <h1><i class="fas fa-gamepad"></i> Космический Кликер</h1>
+            <div class="score-board">
+                <span id="score">0</span>
+                <span class="score-label">ОЧКИ</span>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="character" id="character">
+                <i class="fas fa-rocket"></i>
+            </div>
+            <div class="instructions">
+                Нажимайте на ракету, чтобы зарабатывать очки!
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn" id="clickBtn">
+                <i class="fas fa-mouse-pointer"></i> Кликнуть
+            </button>
+            <button class="btn upgrade" id="upgradeBtn">
+                <i class="fas fa-arrow-up"></i> Улучшить (10 очков)
+            </button>
+            <button class="btn reset" id="resetBtn">
+                <i class="fas fa-redo"></i> Сбросить
+            </button>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <i class="fas fa-bolt"></i>
+                <span>Сила клика: <span id="power">1</span></span>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-chart-line"></i>
+                <span>Уровень: <span id="level">1</span></span>
+            </div>
+        </div>
+
+        <div class="message" id="message"></div>
+
+        <button class="btn share" onclick="shareScore()">
+            <i class="fas fa-share"></i> Поделиться результатом
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
